@@ -1,45 +1,32 @@
-// Data makanan
-
+// Data makanan 
 let makanan = [
     {
-        nama: "Nasi Goreng",
+        nama: "cookies",
         harga: "Rp 15.000",
-        gambar: "https://images.unsplash.com/photo-1603133872878-684f208fb84b",
-        wa: "6282282215587"
+        gambar: "https://i.pinimg.com/736x/04/54/c2/0454c2e1e3aa1b43d88c9be0c9f68fcd.jpg",
+        wa: "62895332395815"
     },
     {
         nama: "Ayam Geprek",
         harga: "Rp 12.000",
         gambar: "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec",
-        wa: "6281234567890"
+        wa: "6285872290318"
     },
     {
-        nama: "Burger",
+        nama: "cheesecuit",
         harga: "Rp 20.000",
-        gambar: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd",
-        wa: "6281234567890"
+        gambar: "https://i.pinimg.com/1200x/bc/61/70/bc6170907a08294c7e08232271b0eac5.jpg",
+        wa: "6289636330539"
     }
-];
+];  
 
-// Data minuman (contoh)
+// Data produk (kategori Produk)
 let minuman = [
     {
-        nama: "Es Teh",
-        harga: "Rp 5.000",
-        gambar: "https://akcdn.detik.net.id/community/media/visual/2020/05/14/0af32d8b-36b7-4555-8e79-4fd54c98f795.jpeg?w=700&q=90",
-        wa: "6281234567890"
-    },
-    {
-        nama: "Jus Jeruk",
-        harga: "Rp 10.000",
-        gambar: "https://mediaindonesia.gumlet.io/news/2023/10/71e0731b190b897f4f412c712314d02e.jpg?w=700&dpr=1.3",
-        wa: "6281234567890"
-    },
-    {
-        nama: "Kopi Tubruk",
-        harga: "Rp 8.000",
-        gambar: "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
-        wa: "6281234567890"
+        nama: "Custom Akrilik",
+        harga: "Rp 15.000",
+        gambar: "https://i.pinimg.com/736x/43/7a/8b/437a8bf6a878f6d9238889bee00f532b.jpg",
+        wa: "6282278696291"
     }
 ];
 
@@ -97,9 +84,12 @@ function renderSection(title, items){
         });
 }
 
-// render makanan dan minuman
+// render makanan dan produk
 renderSection('Makanan', makanan);
-renderSection('Minuman', minuman);
+renderSection('Produk', minuman);
+
+// reset testimoni agar kembali kosong seperti awal
+localStorage.removeItem('ratings');
 
 // setelah merender, pasang handler rating
 initRatings();
@@ -111,7 +101,7 @@ initRatings();
 function chatWA(nama, nomor){
 
 let pesan =
-"Halo penjual, saya mau pesan " + nama;
+"Halo kak, saya mau pesan " + nama;
 
 
 let link =
