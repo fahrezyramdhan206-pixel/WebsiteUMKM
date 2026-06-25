@@ -2,7 +2,7 @@
 let makanan = [
     {
         nama: "cookies",
-        harga: "Rp 15.000",
+        harga: "Rp 20K-25K",
         gambar: "https://i.pinimg.com/736x/04/54/c2/0454c2e1e3aa1b43d88c9be0c9f68fcd.jpg",
         wa: "62895332395815"
     },
@@ -14,7 +14,7 @@ let makanan = [
     },
     {
         nama: "cheesecuit",
-        harga: "Rp 20.000",
+        harga: "Rp 10.000",
         gambar: "https://i.pinimg.com/1200x/bc/61/70/bc6170907a08294c7e08232271b0eac5.jpg",
         wa: "6289636330539"
     }
@@ -24,7 +24,7 @@ let makanan = [
 let minuman = [
     {
         nama: "Custom Akrilik",
-        harga: "Rp 15.000",
+        harga: "",
         gambar: "https://i.pinimg.com/736x/43/7a/8b/437a8bf6a878f6d9238889bee00f532b.jpg",
         wa: "6282278696291"
     }
